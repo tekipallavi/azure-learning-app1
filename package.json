@@ -1,0 +1,27 @@
+{
+  "name": "azure-learning-app1",
+  "version": "1.0.0",
+  "description": "Wanted to add communication between microservices in azure",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tekipallavi/azure-learning-app1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tekipallavi/azure-learning-app1/issues"
+  },
+  "homepage": "https://github.com/tekipallavi/azure-learning-app1#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
